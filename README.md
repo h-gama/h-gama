@@ -14,7 +14,7 @@ As generative models increasingly train on recursively synthesized outputs, clas
 
 * **Core-Anchored MDL ([`ca-mdl-synthetic-collapse`](https://github.com/h-gama/ca-mdl-synthetic-collapse)):** Formulated a constrained generative compression framework coupling Bayesian Information Criterion (BIC) mixture selection with stratified real-core anchors bounded under the **1-Wasserstein metric ($W_1$)** and a **Shannon differential entropy** floor.
 * **Empirical Validation ($N = 15$ Seeds, 30D Real Benchmark, TSTR):** Reduced distributional drift by **68.6%** compared to K-Means++ coresets ($p < .001$) while preserving **92.6%** of human-baseline rare-class recall and **97.1%** of Macro-F1 across 5 recursive generations without artificial variance inflation.
-* **Next-Stage Research (Phase 2 — `DP-BA-CA-MDL`):** Extending core anchoring to $(\epsilon, \delta)$-differentially private, boundary-aware synthetic cores and high-dimensional latent spaces via **Sliced 1-Wasserstein Distance**.
+* **Next-Stage Research:** Extending core anchoring to formal privacy-preserving regimes and high-dimensional joint optimal transport metrics for regulated tabular and multimodal pipelines.
 
 ---
 
